@@ -9,5 +9,7 @@ Para definir una clase en python se hace uso de la palabra reservada "class",  s
 
 ![](https://github.com/valeriayunga/ejercicios_dia_uml/blob/main/image.png)
 
-## Atributos (clase e instancia)
-![](https://github.com/FundComputacionles-P-Oct21-Feb22/taller12-teamvaleria/blob/main/image.png)
+## Atributos (clase e instancia)class Tienda:
+
+
+
