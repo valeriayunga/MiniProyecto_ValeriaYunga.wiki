@@ -5,11 +5,24 @@ En este primer bimestre hemos aprendido las bases de este paradigma de programac
 
 ## Clases
 Las clases son las plantillas para crear objetos, estas engloban los atributos y metodos que le darán características propias al objeto.
+
+En java las clases se definen usando la palabra reservada public, junto a la palabra reservada class, seguido del nombre de la clase con su primera letra en mayúsculo, y por último el uso de llaves para englobar  los atributos y métodos de la misma.
+
 Para definir una clase en python se hace uso de la palabra reservada "class",  seguida de un espacio y el nombre comenzando por mayúscula de la clase,continuado con el símnolo ":" que se usa para iniciar el conjunto de atributos y métodos que se usarán en la clase a partir de la identación.
 
 ![](https://github.com/valeriayunga/ejercicios_dia_uml/blob/main/image.png)
 
-## Atributos (clase e instancia)class Tienda:
+## Atributos (clase e instancia)
+Las variables de instancia son declaradas dentro de la clase, pero fuera de cualquier función, se pueden utilizar desde cualquier método de la clase, se puede utilizar la palabra reservada this en el caso de java o de la palabra self en el caso de python para acceder a ellas, pero al inicializarlas estas toman el valor de uno de los parámetros en el constructor.
+
+Las variables de  clase son declaradas dentro de la clase, pero fuera de cualquier función, se pueden utilizar desde cualquier método de la clase, se puede utilizar el  nombre del atributo el caso de java o de la palabra self dentro de los métodos en el caso de python para acceder a ellas, su diferencia con las clases de instancia es que no se inicializan con un parámetro del constructor, sino que pueden ser inicializadas tanto fuera como dentro de cualquier método.
+
+
+## Métodos get y set
+Como ya sabemos el método set establece un valor a un atributo, en java se lo crea como un método público que no retorna valor seguido del  nombre del método que debe iniciar con la palabra get junto al nombre de la variable a la que se desea establecer un valor , continuado de unos paréntesis que contendría la variable cuyo valor se le asignaría al atributo deseado y unas llaves en donde se hace uso de la palabra reservada this para acceder al atributo y establecer su valor.
+
+Con el método get se obtiene el valor de un atributo ya que retorna el mismo usando la palabra reservada this.
+
 
 
 
