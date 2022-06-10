@@ -35,6 +35,10 @@ Las variables de  clase son declaradas dentro de la clase, pero fuera de cualqui
 Como ya sabemos el método "set" establece un valor a un atributo, en Java se lo crea como un método público que no retorna valor seguido del  nombre del método el cual debe iniciar con la palabra "get" junto al nombre de la variable a la que se desea establecer un valor, continuando con unos paréntesis que contendría la variable cuyo valor se le asignaría al atributo deseado y unas llaves en donde se hace uso de la palabra reservada "this" para acceder al atributo y establecer su valor.
 
 Con el método get se obtiene el valor de un atributo ya que retorna el mismo usando la palabra reservada "this".
+En Python existen algunas maneras de definir los métodos set y get:
+1. Se pueden usar métodos normales con las propiedades características de cada uno.
+2. Usando la función property()que es una función incorporada que crea y devuelve un objeto de propiedad.
+3. Usando decorador `@property`
 
 ### Java 
 ![Captura de pantalla 2022-06-10 135620](https://user-images.githubusercontent.com/92813866/173132143-c21a64ec-45e9-4f4d-bebb-0cbdcc518ffc.png)
