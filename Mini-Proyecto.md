@@ -9,13 +9,21 @@ Las clases son las plantillas para crear objetos, estas engloban los atributos y
 En java las clases se definen usando la palabra reservada "public", junto a la palabra reservada "class", seguido del nombre de la clase con su primera letra en mayúscula, y por último el uso de llaves para englobar  los atributos y métodos de la misma.
 
 Para definir una clase en Python se hace uso de la palabra reservada "class",  seguida de un espacio y el nombre comenzando por mayúscula de la clase,continuado con el símnolo ":" que se usa para iniciar el conjunto de atributos y métodos que se usarán en la clase a partir de la identación.
+![Captura de pantalla 2022-06-10 135022](https://user-images.githubusercontent.com/92813866/173131338-4696b3fc-01dd-4d71-82f0-8cced8f99014.png)
 
 ![](https://github.com/valeriayunga/ejercicios_dia_uml/blob/main/image.png)
+
 
 ## Atributos (clase e instancia)
 Las variables de instancia son declaradas dentro de la clase, pero fuera de cualquier función, se pueden utilizar desde cualquier método de la clase, se puede utilizar la palabra reservada this en el caso de java o de la palabra self en el caso de Python para acceder a ellas, pero al inicializarlas estas toman el valor de uno de los parámetros en el constructor.
 
 Las variables de  clase son declaradas dentro de la clase, pero fuera de cualquier función, se pueden utilizar desde cualquier método de la clase, se puede utilizar el  nombre del atributo en el caso de java o de la palabra self dentro de los métodos en el caso de python para acceder a ellas, su diferencia con las clases de instancia es que no se inicializan con un parámetro del constructor, sino que pueden ser inicializadas tanto fuera como dentro de cualquier método.
+
+### Java
+
+![Captura de pantalla 2022-06-10 135126](https://user-images.githubusercontent.com/92813866/173131441-bfd08ede-9394-49cb-b48e-8319827d2700.png)
+
+### Python
 ![Captura de pantalla 2022-06-10 105027](https://user-images.githubusercontent.com/92813866/173103875-61f62ac3-c8a5-4a4f-87cf-d8104b8816be.png)
 
 ## Métodos get y set
@@ -39,12 +47,12 @@ En Python el constructor es una función que se declara con la palabra reservada
 
 ![Captura de pantalla 2022-06-10 105047](https://user-images.githubusercontent.com/92813866/173104444-f19d59a4-807d-4a3e-bd02-21617f685fec.png)
 ## Sobrecarga de constructores. 
-La sobrecarga de constructores se refiere a tener varios contructores con diferentes parámetros, en Python se puede implimentar este concepto declarando múltiples condiciones, y por cada condición se usa un conjunto diferente de argumentos.
+La sobrecarga de constructores se refiere a tener varios contructores con diferentes parámetros, en Python se puede implimentar este concepto declarando múltiples condiciones, y usar un conjunto diferente de argumentos por cada condición.
 
 ![Captura de pantalla 2022-06-10 105039](https://user-images.githubusercontent.com/92813866/173104701-efd7202c-9c55-4518-bb44-b172c2fc3b44.png)
 ## Creación de objetos.
-En Java se crean objetos en una clase "main", declarando el objeto como tipo de dato seguido del nombre del objeto, el simbolo "=", continuando con la palabra reservada "new" y nuevamente el tipo de dato con paréntesis;
-En Python se pueden crear objetos en una clase "main", que se define como "if__name__='__name__':" a la que se le importa la clase del objeto de la siguiente manera "from Objeto import Objeto"
+En Java se crean objetos en una clase "main", creando una variable de tipo de dato del objeto, seguido del "=" y la palabra reservada "new", 
+En Python se pueden crear objetos en una clase "main", que se define como "if__name__='__main__':" a la que se le importa la clase del objeto de la siguiente manera "from Objeto import Objeto", para crear el objeto se define el nombre del objeto junto con el simbolo "=" y se usa el nombre de la clase añadiendole unos paréntesis donde se enviarán los parámetros del constructor para que se inicializen los atributos de instancia.
 ![Captura de pantalla 2022-06-10 105103](https://user-images.githubusercontent.com/92813866/173104872-3bd7319c-c991-44a9-a4c4-aebc1e1fa65a.png)
 ## Validación de datos.
 ![Captura de pantalla 2022-06-10 105053](https://user-images.githubusercontent.com/92813866/173104976-dc5c7fc0-77dc-4fa6-952a-d5f86243d517.png)
