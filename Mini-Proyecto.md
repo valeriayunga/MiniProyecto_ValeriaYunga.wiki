@@ -39,9 +39,12 @@ En Python el constructor es una función que se declara con la palabra reservada
 
 ![Captura de pantalla 2022-06-10 105047](https://user-images.githubusercontent.com/92813866/173104444-f19d59a4-807d-4a3e-bd02-21617f685fec.png)
 ## Sobrecarga de constructores. 
-La sobrecarga de constructores se refiere a tener varios contructores con diferentes parámetros, en Python se puede implimentar este concepto declarando múltiples condiciones,
+La sobrecarga de constructores se refiere a tener varios contructores con diferentes parámetros, en Python se puede implimentar este concepto declarando múltiples condiciones, y por cada condición se usa un conjunto diferente de argumentos.
+
 ![Captura de pantalla 2022-06-10 105039](https://user-images.githubusercontent.com/92813866/173104701-efd7202c-9c55-4518-bb44-b172c2fc3b44.png)
 ## Creación de objetos.
+En Java se crean objetos en una clase "main", declarando el objeto como tipo de dato seguido del nombre del objeto, el simbolo "=", continuando con la palabra reservada "new" y nuevamente el tipo de dato con paréntesis;
+En Python se pueden crear objetos en una clase "main", que se define como "if__name__='__name__':" a la que se le importa la clase del objeto de la siguiente manera "from Objeto import Objeto"
 ![Captura de pantalla 2022-06-10 105103](https://user-images.githubusercontent.com/92813866/173104872-3bd7319c-c991-44a9-a4c4-aebc1e1fa65a.png)
 ## Validación de datos.
 ![Captura de pantalla 2022-06-10 105053](https://user-images.githubusercontent.com/92813866/173104976-dc5c7fc0-77dc-4fa6-952a-d5f86243d517.png)
